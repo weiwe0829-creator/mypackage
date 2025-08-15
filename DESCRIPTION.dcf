@@ -1,0 +1,10 @@
+Package: mypackage
+Title: My Awesome R Package
+Version: 0.0.0.9000
+Authors@R: 
+    person("Wei", "Ma", email = "weiwe0829@gmail.com", role = c("aut", "cre"))
+Description: This is the most perfect package in the world.
+License: CC0
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
