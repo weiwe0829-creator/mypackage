@@ -4,7 +4,7 @@
 #'
 #' @export
 #'
-#' @example hi('wei')
-hi <- function(Wei) {
-  print(Wei)
+#' @examples hi("Wei")
+hi = function(name) {
+  paste("Hello", name)
 }
